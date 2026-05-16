@@ -1,0 +1,18 @@
+# Raspi-Grocehnn — IoT Product Scanner Dependencies
+# Install on Raspberry Pi 5: pip install -r requirements.txt
+
+# Google Gemini AI (NEW SDK — not deprecated google-generativeai)
+google-genai>=1.0.0
+
+# Firebase Admin SDK (Firestore + Storage + RTDB)
+firebase-admin>=6.2.0
+
+# HTTP requests (internet check, general networking)
+requests>=2.31.0
+
+# ──────────────────────────────────────────────
+# Pre-installed on Raspberry Pi OS (do NOT pip install):
+#   • gpiozero       — GPIO control (Pi 5 compatible)
+#   • picamera2      — Pi Camera via libcamera
+#   • lgpio          — low-level GPIO backend for gpiozero on Pi 5
+# ──────────────────────────────────────────────
